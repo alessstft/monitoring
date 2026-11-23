@@ -1,6 +1,60 @@
 {
   "history": [
     {
+      "time": "2026-11-23T01:27:49.389Z",
+      "checks": [
+        {
+          "id": "group-main",
+          "ok": true,
+          "status": 200,
+          "ms": 206,
+          "error": ""
+        },
+        {
+          "id": "group-monitoring",
+          "ok": true,
+          "status": 200,
+          "ms": 131,
+          "error": ""
+        },
+        {
+          "id": "group-pptx",
+          "ok": true,
+          "status": 200,
+          "ms": 183,
+          "error": ""
+        },
+        {
+          "id": "group-houses",
+          "ok": true,
+          "status": 200,
+          "ms": 107,
+          "error": ""
+        },
+        {
+          "id": "course-git",
+          "ok": true,
+          "status": 200,
+          "ms": 114,
+          "error": ""
+        },
+        {
+          "id": "course-mongodb",
+          "ok": true,
+          "status": 200,
+          "ms": 95,
+          "error": ""
+        },
+        {
+          "id": "test-ok",
+          "ok": true,
+          "status": 200,
+          "ms": 464,
+          "error": ""
+        }
+      ]
+    },
+    {
       "time": "2026-11-22T01:01:45.631Z",
       "checks": [
         {
