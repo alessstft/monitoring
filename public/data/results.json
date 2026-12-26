@@ -1,6 +1,60 @@
 {
   "history": [
     {
+      "time": "2026-12-26T00:58:33.059Z",
+      "checks": [
+        {
+          "id": "group-main",
+          "ok": true,
+          "status": 200,
+          "ms": 308,
+          "error": ""
+        },
+        {
+          "id": "group-monitoring",
+          "ok": true,
+          "status": 200,
+          "ms": 121,
+          "error": ""
+        },
+        {
+          "id": "group-pptx",
+          "ok": true,
+          "status": 200,
+          "ms": 136,
+          "error": ""
+        },
+        {
+          "id": "group-houses",
+          "ok": true,
+          "status": 200,
+          "ms": 131,
+          "error": ""
+        },
+        {
+          "id": "course-git",
+          "ok": true,
+          "status": 200,
+          "ms": 136,
+          "error": ""
+        },
+        {
+          "id": "course-mongodb",
+          "ok": true,
+          "status": 200,
+          "ms": 184,
+          "error": ""
+        },
+        {
+          "id": "test-ok",
+          "ok": true,
+          "status": 200,
+          "ms": 536,
+          "error": ""
+        }
+      ]
+    },
+    {
       "time": "2026-12-25T01:08:17.794Z",
       "checks": [
         {
@@ -1562,60 +1616,6 @@
           "ok": true,
           "status": 200,
           "ms": 371,
-          "error": ""
-        }
-      ]
-    },
-    {
-      "time": "2026-11-26T03:25:12.646Z",
-      "checks": [
-        {
-          "id": "group-main",
-          "ok": true,
-          "status": 200,
-          "ms": 221,
-          "error": ""
-        },
-        {
-          "id": "group-monitoring",
-          "ok": true,
-          "status": 200,
-          "ms": 63,
-          "error": ""
-        },
-        {
-          "id": "group-pptx",
-          "ok": true,
-          "status": 200,
-          "ms": 66,
-          "error": ""
-        },
-        {
-          "id": "group-houses",
-          "ok": true,
-          "status": 200,
-          "ms": 50,
-          "error": ""
-        },
-        {
-          "id": "course-git",
-          "ok": true,
-          "status": 200,
-          "ms": 88,
-          "error": ""
-        },
-        {
-          "id": "course-mongodb",
-          "ok": true,
-          "status": 200,
-          "ms": 59,
-          "error": ""
-        },
-        {
-          "id": "test-ok",
-          "ok": true,
-          "status": 200,
-          "ms": 289,
           "error": ""
         }
       ]
